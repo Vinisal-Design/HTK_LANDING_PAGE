@@ -1,0 +1,20 @@
+# Original site reference files
+original-reference.html
+screencapture-*.pdf
+
+# Scraped assets from original site (not used by LP)
+assets/*.js.download
+assets/*.min.css
+assets/*.css
+!assets/
+assets/css*
+assets/js
+assets/vt*
+assets/v8*
+assets/saved_resource*
+assets/maps.html
+assets/Loja.png
+assets/logo-htktecidos.png
+assets/imagem*.png
+assets/precos.png
+assets/produt.png
